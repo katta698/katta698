@@ -69,9 +69,9 @@ Ten ongoing series. Counts below are generated from the blog, not typed by hand.
 <!-- BLOG-POST-LIST:START -->
 - AWS Daily Intelligence #87 - The orchestrator gets a year, the MicroVM gets eight hours — Nov 27, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-lambda-durable-microvm/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Week 29 - The Migration That Said It Was Done — Nov 27, 2026 <a href="https://jayanthkatta.com/blog/week-29-dms-migration-validation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #106 — Network Load Balancers: Passthrough and Proxy — Nov 27, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-network-load-balancers-passthrough-and-proxy/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #106 — Just-in-Time VM Access — Nov 27, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-just-in-time-vm-access/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #126 — A protected instance has no maximum lifetime — Nov 27, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-asg-max-instance-lifetime/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #105 — Regional External and Internal Application Load Balancers — Nov 26, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-regional-external-and-internal-application-load-balancers/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
