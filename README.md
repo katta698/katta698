@@ -67,11 +67,11 @@ Ten ongoing series. Counts below are generated from the blog, not typed by hand.
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- Week 15 — The Golden Path: 64 Seconds From Push to Running, With No Credential Anywhere — Nov 29, 2026 <a href="https://jayanthkatta.com/blog/week-15-golden-path/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Week 15 — A WAF Guards One Door. The Backend Has Two. — Nov 29, 2026 <a href="https://jayanthkatta.com/blog/week-15-global-load-balancing/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Azure Architecture Series #108 — IPv6 on Azure Networking — Nov 29, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-ipv6-on-azure-networking/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #128 — Zonal balance outranks the policy you chose — Nov 29, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-asg-termination-policies/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Weekly Intelligence #16 — 23-27 November 2026 — Nov 28, 2026 <a href="https://jayanthkatta.com/blog/azure-weekly-intelligence-23-27-november-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Weekly Intelligence #17 - 23-27 November 2026 — Nov 28, 2026 <a href="https://jayanthkatta.com/blog/aws-weekly-intelligence-23-27-november-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Daily Intelligence #88 - The free level is opt-in and the charged one is the default — Nov 28, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-cloudwatch-otel-enrichment/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #107 — Cross-Region Connectivity and Latency — Nov 28, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-cross-region-connectivity-and-latency/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
