@@ -67,11 +67,11 @@ Ten ongoing series. Counts below are generated from the blog, not typed by hand.
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
-- Azure Architecture Series #109 — Azure Route Server — Nov 30, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-azure-route-server/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Architecture Series #129 — Suspend Terminate and the group grows past its maximum — Nov 30, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-asg-suspended-processes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Week 15 — The Golden Path: 64 Seconds From Push to Running, With No Credential Anywhere — Nov 29, 2026 <a href="https://jayanthkatta.com/blog/week-15-golden-path/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Week 15 — A WAF Guards One Door. The Backend Has Two. — Nov 29, 2026 <a href="https://jayanthkatta.com/blog/week-15-global-load-balancing/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #108 — Cloud CDN and Cache Modes — Nov 29, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-cloud-cdn-and-cache-modes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Daily Intelligence #91 - Sample your traces and the cost number shrinks with them — Dec 1, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-cloudwatch-omni-agent-cost/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Daily Intelligence #90 - Nothing fails it over for you — Dec 1, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-ebs-multi-az-volumes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Daily Intelligence #89 - AWS's own guidance says use gp3 for most volumes — Dec 1, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-ebs-adaptive-volumes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Architecture Series #130 — A terminated instance on standby is still reported healthy — Dec 1, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-asg-standby-state/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #109 — Cloud Armor: Policies, Rules and the WAF — Nov 30, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-cloud-armor-policies-rules-and-the-waf/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
