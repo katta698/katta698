@@ -67,11 +67,11 @@ Ten ongoing series. Counts below are generated from the blog, not typed by hand.
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
-- AWS Daily Intelligence #91 - Sample your traces and the cost number shrinks with them — Dec 1, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-cloudwatch-omni-agent-cost/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Daily Intelligence #90 - Nothing fails it over for you — Dec 1, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-ebs-multi-az-volumes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Daily Intelligence #89 - AWS's own guidance says use gp3 for most volumes — Dec 1, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-ebs-adaptive-volumes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Architecture Series #130 — A terminated instance on standby is still reported healthy — Dec 1, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-asg-standby-state/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #109 — Cloud Armor: Policies, Rules and the WAF — Nov 30, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-cloud-armor-policies-rules-and-the-waf/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Daily Intelligence #93 - A different dialect, not a newer engine version — Dec 2, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-athena-duckdb/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Daily Intelligence #92 - You can scope it precisely or block on it, not both — Dec 2, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-ai-cost-governance/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Week 30 - What Actually Protects a Snapshot — Dec 2, 2026 <a href="https://jayanthkatta.com/blog/week-30-ebs-snapshot-protection/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #111 — Compute Engine Machine Families: How to Read the Names — Dec 2, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-compute-engine-machine-families-how-to-read-the-names/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Azure Architecture Series #111 — VM Series, and How the Letters Map to Real Hardware — Dec 2, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-vm-series-and-how-the-letters-map-to-real-hardware/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
