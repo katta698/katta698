@@ -23,7 +23,7 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 
 | Focus | Current work |
 |:---|:---|
-| **Building** | Week 15 — The Golden Path: 64 Seconds From Push to Running, With No Credential Anywhere - 52-week AWS Platform Engineering Lab |
+| **Building** | Week 30 - What Actually Protects a Snapshot - 52-week AWS Platform Engineering Lab |
 | **Learning** | HashiCorp Certified Terraform Associate 004 |
 | **Pursuing** | AWS Solutions Architect Professional |
 
