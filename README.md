@@ -67,11 +67,11 @@ Ten ongoing series. Counts below are generated from the blog, not typed by hand.
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- Azure Architecture Series #113 — VM Sizing: The Mistakes That Recur — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-vm-sizing-the-mistakes-that-recur/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #96 - Two DuckDB bets, pointing opposite ways — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-duckdb-and-databases/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Azure Architecture Series #112 — vCPU Quotas, Families and Regional Capacity — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-vcpu-quotas-families-and-regional-capacity/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #133 — Thirteen posts about a control plane you were told not to call — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-static-stability/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #95 - One name, nine availability footprints — Dec 3, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-ops-agent-rename/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Architecture Series #132 — The shift that will not wait for your Auto Scaling group — Dec 3, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-arc-zonal-autoshift/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Daily Intelligence #94 - A branch you cannot merge — Dec 2, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-aurora-database-branching/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
