@@ -67,11 +67,11 @@ Ten ongoing series. Counts below are generated from the blog, not typed by hand.
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- Azure Weekly Intelligence #17 — 30 November-4 December 2026 — Dec 5, 2026 <a href="https://jayanthkatta.com/blog/azure-weekly-intelligence-30-november-4-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Azure Architecture Series #114 — Ephemeral OS Disks — Dec 5, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-ephemeral-os-disks/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #113 — Compute-Optimised and Memory-Optimised Families — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-compute-optimised-and-memory-optimised-families/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #113 — VM Sizing: The Mistakes That Recur — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-vm-sizing-the-mistakes-that-recur/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #96 - Two DuckDB bets, pointing opposite ways — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-duckdb-and-databases/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #112 — General-Purpose Families: E2, N2, N4 and C4 — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-general-purpose-families-e2-n2-n4-and-c4/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #112 — vCPU Quotas, Families and Regional Capacity — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-vcpu-quotas-families-and-regional-capacity/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
