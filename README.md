@@ -69,9 +69,9 @@ Ten ongoing series. Counts below are generated from the blog, not typed by hand.
 <!-- BLOG-POST-LIST:START -->
 - Azure Weekly Intelligence #17 — 30 November-4 December 2026 — Dec 5, 2026 <a href="https://jayanthkatta.com/blog/azure-weekly-intelligence-30-november-4-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Weekly Intelligence #17 - 30 November to 4 December 2026 — Dec 5, 2026 <a href="https://jayanthkatta.com/blog/gcp-weekly-intelligence-30-november-to-4-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Weekly Intelligence #18 - 30 November-4 December 2026 — Dec 5, 2026 <a href="https://jayanthkatta.com/blog/aws-weekly-intelligence-30-november-4-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Daily Intelligence #97 - The recommendation engine you buy from Support — Dec 5, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-well-architected-optimization/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #114 — Custom Machine Types and Extended Memory — Dec 5, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-custom-machine-types-and-extended-memory/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #114 — Ephemeral OS Disks — Dec 5, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-ephemeral-os-disks/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #113 — Compute-Optimised and Memory-Optimised Families — Dec 4, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-compute-optimised-and-memory-optimised-families/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
