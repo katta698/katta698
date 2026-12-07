@@ -68,7 +68,7 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
-- Observability Series #1 — The agent opened its own investigation, correlated two vendors and wrote the RCA; the one thing it never did was fix anything — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/observability-ops-agent-autonomous-investigations/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Ops Agent in Practice: Cross-Account Incident Investigation, RCA and Human-Controlled Actions — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/observability-ops-agent-autonomous-investigations/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #116 — Boot Disks and Operating System Choice — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-boot-disks-and-operating-system-choice/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #116 — VM Images: Marketplace, Specialised and Generalised — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-vm-images-marketplace-specialised-and-generalised/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #136 — A two-minute warning and nowhere to go — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-interruptible-capacity-reservations/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
