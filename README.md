@@ -68,10 +68,10 @@ Ten ongoing series. Counts below are generated from the blog, not typed by hand.
 
 <!-- BLOG-POST-LIST:START -->
 - GCP Architecture Series #116 — Boot Disks and Operating System Choice — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-boot-disks-and-operating-system-choice/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Azure Architecture Series #116 — VM Images: Marketplace, Specialised and Generalised — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-vm-images-marketplace-specialised-and-generalised/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #115 — Machine Images, Custom Images and Image Families — Dec 6, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-machine-images-custom-images-and-image-families/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #115 — Generation 1 versus Generation 2 VMs, and Trusted Launch — Dec 6, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-generation-1-versus-generation-2-vms-and-trusted-launch/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #135 — Every block ends at 11:30 UTC — Dec 6, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-capacity-blocks-for-ml/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Weekly Intelligence #17 — 30 November-4 December 2026 — Dec 5, 2026 <a href="https://jayanthkatta.com/blog/azure-weekly-intelligence-30-november-4-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
