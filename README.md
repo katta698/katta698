@@ -23,7 +23,7 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 
 | Focus | Current work |
 |:---|:---|
-| **Building** | Week 16 — One Connection String, Two Regions: A Geo-Failover Measured at 11.2 Seconds - 52-week AWS Platform Engineering Lab |
+| **Building** | Week 16 — A NAT Gateway Is Not an Egress Control - 52-week AWS Platform Engineering Lab |
 | **Learning** | HashiCorp Certified Terraform Associate 004 |
 | **Pursuing** | AWS Solutions Architect Professional |
 
