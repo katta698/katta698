@@ -53,7 +53,7 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 | **GCP Architecture Series** | The same treatment on Google Cloud, written while learning the platform rather than from years of it — which is exactly why every figure is checked against Google's own documentation before it ships. | 116 posts |
 | **AWS Weekly Lab** | One production-grade capability built end to end each week. Working Terraform, an architecture diagram, and an honest writeup of what broke. | 30 of 52 |
 | **Azure Weekly Lab** | The same on Azure — one capability built and proven to run before it is written about, which is why a lab post goes out when the build works rather than on a fixed day. | 16 of 52 |
-| **GCP Weekly Lab** | The same on Google Cloud, on a platform being learned in the open — so the evidence is a screenshot of a control refusing something it is meant to refuse, rather than a claim that it would. | 15 of 52 |
+| **GCP Weekly Lab** | The same on Google Cloud, on a platform being learned in the open — so the evidence is a screenshot of a control refusing something it is meant to refuse, rather than a claim that it would. | 16 of 52 |
 | **Observability Series** | — | 1 post |
 | **AWS Daily Intelligence** | What AWS shipped, and whether it actually changes anything. Every claim cited to official AWS documentation. | 97 posts |
 | **AWS Weekly Intelligence** | Everything AWS shipped in one week, ranked, published Saturday once the week is closed. The inventory is built from AWS's own feeds by script, because summarising them by hand missed a third of one week. | 18 posts |
