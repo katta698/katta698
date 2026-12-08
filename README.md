@@ -69,10 +69,10 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 
 <!-- BLOG-POST-LIST:START -->
 - Week 16 — A NAT Gateway Is Not an Egress Control — Dec 8, 2026 <a href="https://jayanthkatta.com/blog/week-16-cloud-nat-egress-control/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Daily Intelligence #98 - The dashboard that names everybody — Dec 8, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-quick-usage-datasets/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Architecture Series #137 — The group holds every type. Your launch picks one. — Dec 8, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-capacity-reservation-resource-groups/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Week 16 — One Connection String, Two Regions: A Geo-Failover Measured at 11.2 Seconds — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/week-16-sql-failover-group/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Ops Agent in Practice: Cross-Account Incident Investigation, RCA and Human-Controlled Actions — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/observability-ops-agent-autonomous-investigations/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #116 — Boot Disks and Operating System Choice — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-boot-disks-and-operating-system-choice/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #116 — VM Images: Marketplace, Specialised and Generalised — Dec 7, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-vm-images-marketplace-specialised-and-generalised/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
