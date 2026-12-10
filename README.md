@@ -68,7 +68,7 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
-- Observability Series #2 — The agent fixed it. The permission to break things was granted, the permission to undo them was not, and the control that stopped it was not the one I built — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/observability-ops-agent-directed-remediation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Observability Series #2 — Let AWS Ops Agent resize an EBS volume for you, behind a human approval that CloudTrail attributes by name — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/observability-ops-agent-directed-remediation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #99 - Ten times the tables, the same namespaces — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-s3-tables-table-quota/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #118 — Shielded VM and Integrity Monitoring — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-shielded-vm-and-integrity-monitoring/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #118 — Building Images with Packer and Image Builder — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-building-images-with-packer-and-image-builder/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
