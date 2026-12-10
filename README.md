@@ -69,10 +69,10 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 
 <!-- BLOG-POST-LIST:START -->
 - Observability Series #2 — The agent fixed it. The permission to break things was granted, the permission to undo them was not, and the control that stopped it was not the one I built — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/observability-ops-agent-directed-remediation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Daily Intelligence #99 - Ten times the tables, the same namespaces — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-s3-tables-table-quota/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Architecture Series #138 — Maintain is not a health check — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-ec2-fleet-versus-auto-scaling-group/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Week 16 — A NAT Gateway Is Not an Egress Control — Dec 8, 2026 <a href="https://jayanthkatta.com/blog/week-16-cloud-nat-egress-control/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #98 - The dashboard that names everybody — Dec 8, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-quick-usage-datasets/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #117 — Instance Metadata and Startup Scripts — Dec 8, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-instance-metadata-and-startup-scripts/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #117 — Azure Compute Gallery and Image Versioning — Dec 8, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-azure-compute-gallery-and-image-versioning/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
