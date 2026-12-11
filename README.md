@@ -68,11 +68,11 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- AWS Daily Intelligence #101 - The driver that already knows who the writer is — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-rust-driver-wrapper/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Week 31 - Clone or Restore — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/week-31-ebs-clone-or-restore/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #119 — Sole-Tenant Nodes — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-sole-tenant-nodes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Architecture Series #140 — Capacity first, then the cheapest of those — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-spot-allocation-strategies/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #100 - The hands-free mode that needs your hands — Dec 10, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-quick-voice-mode/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Architecture Series #139 — The instance it replaced had 32 minutes left — Dec 10, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-capacity-rebalancing/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Observability Series #2 — Let AWS Ops Agent resize an EBS volume for you, behind a human approval that CloudTrail attributes by name — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/observability-ops-agent-directed-remediation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Daily Intelligence #99 - Ten times the tables, the same namespaces — Dec 9, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-s3-tables-table-quota/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
