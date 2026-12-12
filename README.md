@@ -68,11 +68,11 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- Azure Architecture Series #120 — Zonal, Zone-Redundant and Regional Deployments — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-zonal-zone-redundant-and-regional-deployments/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #120 — GPUs and TPUs Attached to Instances — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-gpus-and-tpus-attached-to-instances/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #101 - The driver that already knows who the writer is — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-rust-driver-wrapper/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Week 31 - Clone or Restore — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/week-31-ebs-clone-or-restore/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #119 — Sole-Tenant Nodes — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-sole-tenant-nodes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #119 — Availability Sets, Update Domains and Fault Domains — Dec 11, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-availability-sets-update-domains-and-fault-domains/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
