@@ -69,10 +69,10 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 
 <!-- BLOG-POST-LIST:START -->
 - Azure Weekly Intelligence #18 — 7-11 December 2026 — Dec 12, 2026 <a href="https://jayanthkatta.com/blog/azure-weekly-intelligence-7-11-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Weekly Intelligence #18 - 7 to 11 December 2026 — Dec 12, 2026 <a href="https://jayanthkatta.com/blog/gcp-weekly-intelligence-7-to-11-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Weekly Intelligence #19 - 7-11 December 2026 — Dec 12, 2026 <a href="https://jayanthkatta.com/blog/aws-weekly-intelligence-7-11-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #102 - All commercial Regions, one destination each — Dec 12, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-rds-cross-region-backup-additional-volumes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #121 — Virtual Machine Scale Sets: Uniform versus Flexible — Dec 12, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-virtual-machine-scale-sets-uniform-versus-flexible/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Architecture Series #141 — A price filter runs before your strategy — Dec 12, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-attribute-based-instance-type-selection/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #121 — Local SSD: The Performance, and the Data You Will Lose — Dec 12, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-local-ssd-performance-and-data-loss/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
