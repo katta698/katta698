@@ -68,11 +68,11 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- GCP Architecture Series #123 — Hyperdisk and Provisioned IOPS — Dec 14, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-hyperdisk-and-provisioned-iops/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #122 — Persistent Disk Types and Their Performance Envelopes — Dec 13, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-persistent-disk-performance/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #122 — Autoscale Rules, and What a Metric Really Measures — Dec 13, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-autoscale-rules-and-what-a-metric-really-measures/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #142 — The preview does not run the filters — Dec 13, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-preview-instance-types-from-requirements/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Weekly Intelligence #18 — 7-11 December 2026 — Dec 12, 2026 <a href="https://jayanthkatta.com/blog/azure-weekly-intelligence-7-11-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Weekly Intelligence #18 - 7 to 11 December 2026 — Dec 12, 2026 <a href="https://jayanthkatta.com/blog/gcp-weekly-intelligence-7-to-11-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
