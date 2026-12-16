@@ -69,10 +69,10 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 
 <!-- BLOG-POST-LIST:START -->
 - AWS Daily Intelligence #104 — Four new fields, and the format that cannot reach them — Dec 16, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-tgw-flow-log-fields/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #125 — Regional Persistent Disks — Dec 16, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-regional-persistent-disks/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #145 — The role named Spot does not launch anything — Dec 16, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-spot-service-linked-roles/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #103 — Eleven frameworks, and a default that only logs — Dec 15, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-network-firewall-agentic-frameworks/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #144 — Eight ceilings, seven of them zero — Dec 15, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-spot-instance-quotas/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #124 — Spot VMs: Eviction Policies and Pricing — Dec 15, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-spot-vms-eviction-policies-and-pricing/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
