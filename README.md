@@ -69,10 +69,10 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 
 <!-- BLOG-POST-LIST:START -->
 - Azure Architecture Series #127 — Azure Hybrid Benefit — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-azure-hybrid-benefit/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #127 — Managed Instance Groups: Zonal and Regional — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-managed-instance-groups-zonal-and-regional/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #105 — Encryption you can change, on an instance you cannot modify — Dec 17, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-rds-encryption-changes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #146 — A billing feed that still asks for an ACL — Dec 17, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-spot-instance-data-feed/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #126 — Savings Plans for Compute — Dec 17, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-savings-plans-for-compute/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- The DNS record exists. Why is my application getting NXDOMAIN? — Dec 17, 2026 <a href="https://jayanthkatta.com/blog/week-17-cloud-dns-split-horizon/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
