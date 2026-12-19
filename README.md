@@ -68,11 +68,11 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- AWS Architecture Series #147 — The Region you called is not the Region that answered — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-bedrock-invocation-paths/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Why I Pray: Gratitude, Humility and the Art of Living — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/why-i-pray/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #127 — Azure Hybrid Benefit — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-azure-hybrid-benefit/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - The MERGE That Rewrote 4.9 Million Rows to Change 34,862 — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/data-01-delta-merge-write-amplification/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Week 32 - Self-Service Analytics Without Copies — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/week-32-redshift-serverless-self-service/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #127 — Managed Instance Groups: Zonal and Regional — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-managed-instance-groups-zonal-and-regional/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
