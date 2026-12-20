@@ -68,11 +68,11 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- AWS Architecture Series #149 — The alarm reads more data than you configured — Dec 20, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-cloudwatch-alarms-missing-data/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Weekly Intelligence #20 - 14-18 December 2026 — Dec 19, 2026 <a href="https://jayanthkatta.com/blog/aws-weekly-intelligence-14-18-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #107 — An in-place upgrade whose rollback is not in place — Dec 19, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-rds-db2-major-version-upgrade/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #148 — The throughput switch that changes what replication promises — Dec 19, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-dms-batch-apply-validation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #147 — The Region you called is not the Region that answered — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-bedrock-invocation-paths/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Daily Intelligence #106 — Change history next to telemetry, for one kind of recorder — Dec 18, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-config-items-to-cloudwatch/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
