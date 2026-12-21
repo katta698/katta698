@@ -70,9 +70,9 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <!-- BLOG-POST-LIST:START -->
 - AWS Architecture Series #150 — The discount does not go where you think it goes — Dec 21, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-savings-plans-discount-order/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #130 — Accelerated Networking — Dec 21, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-accelerated-networking/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #130 — Rolling Updates and Canary Releases in a MIG — Dec 21, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-rolling-updates-and-canary-releases/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #149 — The alarm reads more data than you configured — Dec 20, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-cloudwatch-alarms-missing-data/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Weekly Intelligence #19 - 14 to 18 December 2026 — Dec 20, 2026 <a href="https://jayanthkatta.com/blog/gcp-weekly-intelligence-14-to-18-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Weekly Intelligence #19 — 14-18 December 2026 — Dec 20, 2026 <a href="https://jayanthkatta.com/blog/azure-weekly-intelligence-14-18-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
