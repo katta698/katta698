@@ -68,11 +68,11 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- AWS Daily Intelligence #108 — Per-group rule limits, and the ceiling that still multiplies — Dec 22, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-security-group-custom-rule-limits/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #151 — The endpoint policy that allows everything — Dec 22, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-endpoint-policies-private-dns/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #150 — The discount does not go where you think it goes — Dec 21, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-savings-plans-discount-order/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #130 — Accelerated Networking — Dec 21, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-accelerated-networking/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #130 — Rolling Updates and Canary Releases in a MIG — Dec 21, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-rolling-updates-and-canary-releases/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Architecture Series #149 — The alarm reads more data than you configured — Dec 20, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-cloudwatch-alarms-missing-data/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
