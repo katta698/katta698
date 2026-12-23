@@ -71,8 +71,8 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 - AWS Daily Intelligence #108 — Per-group rule limits, and the ceiling that still multiplies — Dec 22, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-security-group-custom-rule-limits/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #151 — The endpoint policy that allows everything — Dec 22, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-endpoint-policies-private-dns/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #131 — Disk Types: Ultra, Premium SSD v2, Premium, Standard SSD, HDD — Dec 22, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-disk-types/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #131 — Stateful Managed Instance Groups — Dec 22, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-stateful-managed-instance-groups/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #150 — The discount does not go where you think it goes — Dec 21, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-savings-plans-discount-order/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #130 — Accelerated Networking — Dec 21, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-accelerated-networking/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
