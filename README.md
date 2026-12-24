@@ -72,7 +72,7 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 - AWS Daily Intelligence #109 — One branding style, up to 100 app clients — Dec 23, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-cognito-shared-branding/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #152 — Two roles, and neither one is where you looked — Dec 23, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-ecs-task-roles/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Week 33 - A Column Filter That Does Nothing — Dec 23, 2026 <a href="https://jayanthkatta.com/blog/week-33-lake-formation-filter-bypass/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Daily Intelligence #108 — Per-group rule limits, and the ceiling that still multiplies — Dec 22, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-security-group-custom-rule-limits/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Week 18 — Storage That Survives an Auditor: A Blob the Subscription Owner Cannot Delete — Dec 23, 2026 <a href="https://jayanthkatta.com/blog/week-18-immutable-storage/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
