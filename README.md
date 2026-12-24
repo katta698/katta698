@@ -69,10 +69,10 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 
 <!-- BLOG-POST-LIST:START -->
 - Observability Series #3 — One alarm, two paths: a $0.004 SSM runbook or a $1.68 Ops Agent investigation, decided by twelve lines of EventBridge JSON — Dec 24, 2026 <a href="https://jayanthkatta.com/blog/observability-runbook-vs-agent-remediation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Architecture Series #153 — The lock that outlives the storage class — Dec 24, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-s3-object-lock-lifecycle/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Terraform can switch VPC Flow Logs on. It cannot switch them off. — Dec 23, 2026 <a href="https://jayanthkatta.com/blog/week-18-network-observability/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #109 — One branding style, up to 100 app clients — Dec 23, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-cognito-shared-branding/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #152 — Two roles, and neither one is where you looked — Dec 23, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-ecs-task-roles/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #132 — Disk Bursting: On-Demand and Credit-Based — Dec 23, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-disk-bursting/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
