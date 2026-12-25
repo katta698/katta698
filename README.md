@@ -72,7 +72,7 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 - AWS Daily Intelligence #110 — Reopening your own account, if you can still sign in — Dec 24, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-account-self-service-reopening/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #153 — The lock that outlives the storage class — Dec 24, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-s3-object-lock-lifecycle/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #133 — Disk Performance, and the VM's Own IOPS Ceiling — Dec 24, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-disk-performance-and-vm-ceiling/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Terraform can switch VPC Flow Logs on. It cannot switch them off. — Dec 23, 2026 <a href="https://jayanthkatta.com/blog/week-18-network-observability/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #133 — Spot VMs: Behaviour and Interruption — Dec 24, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-spot-vms-behaviour-and-interruption/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
