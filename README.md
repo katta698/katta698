@@ -71,8 +71,8 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 - Cheap Writes, Billed Later: What Deletion Vectors Cost a Reader — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/data-02-deletion-vector-read-cost/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #111 — Five prerequisites before an agent touches a legacy system — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-modernization-agentic-prerequisites/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #154 — The finding you resolved and the finding you created — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-access-analyzer-findings/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #134 — From Preemptible to Spot: What Changed — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-from-preemptible-to-spot/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Observability Series #3 — One alarm, two paths: a $0.004 SSM runbook or a $1.68 Ops Agent investigation, decided by twelve lines of EventBridge JSON — Dec 24, 2026 <a href="https://jayanthkatta.com/blog/observability-runbook-vs-agent-remediation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Daily Intelligence #110 — Reopening your own account, if you can still sign in — Dec 24, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-account-self-service-reopening/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
