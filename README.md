@@ -68,11 +68,11 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- GCP Architecture Series #135 — Sustained Use Discounts — Dec 26, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-sustained-use-discounts/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Cheap Writes, Billed Later: What Deletion Vectors Cost a Reader — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/data-02-deletion-vector-read-cost/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #111 — Five prerequisites before an agent touches a legacy system — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-modernization-agentic-prerequisites/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #154 — The finding you resolved and the finding you created — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-access-analyzer-findings/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #134 — Host Caching, and When It Hurts — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-host-caching/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #134 — From Preemptible to Spot: What Changed — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-from-preemptible-to-spot/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
