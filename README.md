@@ -68,11 +68,11 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- AWS Daily Intelligence #112 — One bad row rejects the whole request — Dec 26, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-s3-tables-putrows-regions/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Weekly Intelligence #20 - 21 to 25 December 2026 — Dec 26, 2026 <a href="https://jayanthkatta.com/blog/gcp-weekly-intelligence-21-to-25-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #135 — Sustained Use Discounts — Dec 26, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-sustained-use-discounts/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #155 — The write that failed and charged you for the item it did not write — Dec 26, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-dynamodb-conditional-writes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Cheap Writes, Billed Later: What Deletion Vectors Cost a Reader — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/data-02-deletion-vector-read-cost/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Daily Intelligence #111 — Five prerequisites before an agent touches a legacy system — Dec 25, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-modernization-agentic-prerequisites/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
