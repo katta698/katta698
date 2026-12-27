@@ -69,10 +69,10 @@ Eleven ongoing series. Counts below are generated from the blog, not typed by ha
 
 <!-- BLOG-POST-LIST:START -->
 - AWS Architecture Series #156 — The batch size of 10,000 that delivers ten — Dec 27, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-sqs-fifo-event-source-mappings/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Data Series #1 — Iceberg v3 went GA with deletion vectors and row tracking, which ends the format argument and starts the catalog one — Dec 27, 2026 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-iceberg-v3-managed-tables/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Weekly Intelligence #21 - 21-25 December 2026 — Dec 26, 2026 <a href="https://jayanthkatta.com/blog/aws-weekly-intelligence-21-25-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #112 — One bad row rejects the whole request — Dec 26, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-s3-tables-putrows-regions/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Weekly Intelligence #20 - 21 to 25 December 2026 — Dec 26, 2026 <a href="https://jayanthkatta.com/blog/gcp-weekly-intelligence-21-to-25-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Weekly Intelligence #20 — 21-25 December 2026 — Dec 26, 2026 <a href="https://jayanthkatta.com/blog/azure-weekly-intelligence-21-25-december-2026/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
