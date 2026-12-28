@@ -44,7 +44,7 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 <img src="assets/section-03-the-work.svg" height="40" alt="03 — THE WORK" />
 
 <!-- SERIES-LIST:START -->
-Twelve ongoing series. Counts below are generated from the blog, not typed by hand.
+13 ongoing series. Counts below are generated from the blog, not typed by hand.
 
 | Series | What it is | Published |
 |:---|:---|:---|
@@ -56,6 +56,7 @@ Twelve ongoing series. Counts below are generated from the blog, not typed by ha
 | **GCP Weekly Lab** | The same on Google Cloud, on a platform being learned in the open — so the evidence is a screenshot of a control refusing something it is meant to refuse, rather than a claim that it would. | 18 of 58 |
 | **Observability Series** | — | 3 posts |
 | **Observability Architecture Series** | — | 1 post |
+| **Data Series** | — | 1 post |
 | **AWS Daily Intelligence** | What AWS shipped, and whether it actually changes anything. Every claim cited to official AWS documentation. | 112 posts |
 | **AWS Weekly Intelligence** | Everything AWS shipped in one week, ranked, published Saturday once the week is closed. The inventory is built from AWS's own feeds by script, because summarising them by hand missed a third of one week. | 21 posts |
 | **Azure Weekly Intelligence** | The same for Azure — one week of announcements, ranked, read from Microsoft's own release feeds rather than from a summary of them. | 20 posts |
