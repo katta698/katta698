@@ -70,11 +70,11 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- GCP Architecture Series #137 — Reservations, and How They Interact with Commitments — Dec 28, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-reservations-and-commitments/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Data Series #2 — Oracle CDC into the lakehouse went GA, and every hard part of it is on the Oracle side — Dec 28, 2026 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-oracle-integrated-cdc/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Observability Architecture Series #1 — Your metrics outlive their resolution, and all three clouds disagree about by how much — Dec 27, 2026 <a href="https://jayanthkatta.com/blog/observability-architecture-metric-retention-three-clouds/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #136 — Disk Encryption: SSE, ADE and Encryption at Host — Dec 27, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-disk-encryption/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #156 — The batch size of 10,000 that delivers ten — Dec 27, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-sqs-fifo-event-source-mappings/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #136 — Committed Use Discounts: Spend-Based and Resource-Based — Dec 27, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-committed-use-discounts/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
