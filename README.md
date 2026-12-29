@@ -70,11 +70,11 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- Data Series #3 — Search optimization claims up to 95% lower latency, and the four conditions attached to it decide whether you ever see it — Dec 29, 2026 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-search-optimization/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Observability Architecture Series #2 — One metric, 20,000 time series: cardinality is a bill in AWS, a wall in Azure, and a byte count in Google Cloud — Dec 28, 2026 <a href="https://jayanthkatta.com/blog/observability-architecture-metric-cardinality-three-clouds/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #137 — Azure Backup for Virtual Machines — Dec 28, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-backup-for-virtual-machines/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #157 — The cookie you forwarded, and the object you now store nine times — Dec 28, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-cloudfront-cache-key/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #137 — Reservations, and How They Interact with Commitments — Dec 28, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-reservations-and-commitments/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Data Series #2 — Oracle CDC into the lakehouse went GA, and every hard part of it is on the Oracle side — Dec 28, 2026 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-oracle-integrated-cdc/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
