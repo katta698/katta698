@@ -71,10 +71,10 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 
 <!-- BLOG-POST-LIST:START -->
 - Observability Architecture Series #4 — A 3-of-3 CloudWatch alarm can fire on one breaching datapoint, and your missing-data setting is often ignored — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-alarm-evaluation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Daily Intelligence #114 — A new key for the green environment, and a door that only opens one way — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-rds-blue-green-encryption-changes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #139 — Update Manager and Patching at Scale — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-update-manager-and-patching-at-scale/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #159 — The request your SCP never saw — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-scp-evaluation-boundaries/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #139 — Live Migration and Host Maintenance Policy — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-live-migration-and-host-maintenance/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Observability Architecture Series #3 — p99 is a property of how you publish, not of your traffic, and the aggregation CloudWatch recommends throws it away — Dec 29, 2026 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-percentiles-raw-datapoints/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
