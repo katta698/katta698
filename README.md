@@ -71,10 +71,10 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 
 <!-- BLOG-POST-LIST:START -->
 - AWS Architecture Series #159 — The request your SCP never saw — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-scp-evaluation-boundaries/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Architecture Series #139 — Live Migration and Host Maintenance Policy — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-live-migration-and-host-maintenance/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Observability Architecture Series #3 — p99 is a property of how you publish, not of your traffic, and the aggregation CloudWatch recommends throws it away — Dec 29, 2026 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-percentiles-raw-datapoints/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Data Series #3 — Search optimization claims up to 95% lower latency, and the four conditions attached to it decide whether you ever see it — Dec 29, 2026 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-search-optimization/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #113 — One GovCloud Region, and the control plane that has no SCP — Dec 29, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-quick-flows-govcloud-west/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #138 — VM Extensions and the Guest Agent — Dec 29, 2026 <a href="https://jayanthkatta.com/blog/azure-architecture-vm-extensions-and-the-guest-agent/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
