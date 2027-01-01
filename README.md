@@ -57,7 +57,7 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 | **Observability Series** | — | 3 posts |
 | **Observability Architecture Series** | — | 4 posts |
 | **Data Series** | — | 5 posts |
-| **AWS Daily Intelligence** | What AWS shipped, and whether it actually changes anything. Every claim cited to official AWS documentation. | 114 posts |
+| **AWS Daily Intelligence** | What AWS shipped, and whether it actually changes anything. Every claim cited to official AWS documentation. | 115 posts |
 | **AWS Weekly Intelligence** | Everything AWS shipped in one week, ranked, published Saturday once the week is closed. The inventory is built from AWS's own feeds by script, because summarising them by hand missed a third of one week. | 21 posts |
 | **Azure Weekly Intelligence** | The same for Azure — one week of announcements, ranked, read from Microsoft's own release feeds rather than from a summary of them. | 20 posts |
 | **GCP Weekly Intelligence** | The same for Google Cloud, built from the combined release-notes feed — which publishes one entry per calendar day rather than per announcement, so a day has to be taken apart before anything can be counted. | 20 posts |
