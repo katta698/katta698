@@ -70,11 +70,11 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- Observability Architecture Series #6 — An anomaly detection band retrains on your regression, so a fault that persists becomes the baseline it is measured against — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-anomaly-detection/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Observability Architecture Series #5 — A composite alarm does not silence its children, and its suppression window expires on a timer — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-composite-alarms/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Data Series #5 — Databricks says don't partition under 100 TB, and almost every table you own is under it — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-liquid-clustering-vs-partitioning/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #115 — An estimate labelled as one, and five read-only tools — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-senpex-logistics-mcp-agentcore/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Architecture Series #160 — The colder tier that charges you for the warm one you left — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-s3-lifecycle-minimum-durations/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- GCP Architecture Series #140 — Instance Scheduling, Suspend and Resume — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-instance-scheduling-suspend-and-resume/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
