@@ -72,9 +72,9 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 <!-- BLOG-POST-LIST:START -->
 - Observability Architecture Series #6 — An anomaly detection band retrains on your regression, so a fault that persists becomes the baseline it is measured against — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-anomaly-detection/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Data Series #6 — Your Delta recovery window is seven days by default, and a job you didn't schedule closes it — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-time-travel-and-vacuum/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Azure Architecture Series #141 — Boot Diagnostics, and Recovering a Broken VM — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/azure-architecture-boot-diagnostics-and-recovering-a-broken-vm/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #141 — OS Login and SSH Key Management — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/gcp-architecture-os-login-and-ssh-key-management/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Observability Architecture Series #5 — A composite alarm does not silence its children, and its suppression window expires on a timer — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-composite-alarms/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Data Series #5 — Databricks says don't partition under 100 TB, and almost every table you own is under it — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-liquid-clustering-vs-partitioning/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
