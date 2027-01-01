@@ -71,10 +71,10 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 
 <!-- BLOG-POST-LIST:START -->
 - Data Series #5 — Databricks says don't partition under 100 TB, and almost every table you own is under it — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-liquid-clustering-vs-partitioning/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- AWS Architecture Series #160 — The colder tier that charges you for the warm one you left — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/aws-architecture-s3-lifecycle-minimum-durations/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #140 — Instance Scheduling, Suspend and Resume — Dec 31, 2026 <a href="https://jayanthkatta.com/blog/gcp-architecture-instance-scheduling-suspend-and-resume/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Observability Architecture Series #4 — A 3-of-3 CloudWatch alarm can fire on one breaching datapoint, and your missing-data setting is often ignored — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-alarm-evaluation/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #114 — A new key for the green environment, and a door that only opens one way — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-rds-blue-green-encryption-changes/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Data Series #4 — Lakebase puts Postgres in the lakehouse, and the sync mode you pick is a cost decision disguised as a latency one — Dec 30, 2026 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-lakebase-synced-tables/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
