@@ -70,11 +70,11 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 <img src="assets/section-04-writing.svg" height="40" alt="04 — LATEST WRITING" />
 
 <!-- BLOG-POST-LIST:START -->
+- Observability Architecture Series #7 — You cannot alarm on a SEARCH expression, and eight metric math functions carry a warning not to use them in alarms at all — Jan 2, 2027 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-metric-math-search/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- Data Series #7 — Partitioning a table switches off row-level concurrency, and nothing tells you — Jan 2, 2027 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-isolation-and-write-conflicts/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Observability Architecture Series #6 — An anomaly detection band retrains on your regression, so a fault that persists becomes the baseline it is measured against — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-anomaly-detection/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Data Series #6 — Your Delta recovery window is seven days by default, and a job you didn't schedule closes it — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-time-travel-and-vacuum/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - AWS Daily Intelligence #116 — Eleven levels where there were five, and level 0 is one of them — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/aws-daily-intelligence-connect-proficiency-0-to-10/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Azure Architecture Series #141 — Boot Diagnostics, and Recovering a Broken VM — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/azure-architecture-boot-diagnostics-and-recovering-a-broken-vm/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- AWS Architecture Series #161 — The retention setting that does not delete, and the charge it does not refund — Jan 1, 2027 <a href="https://jayanthkatta.com/blog/aws-architecture-cloudwatch-logs-retention/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
