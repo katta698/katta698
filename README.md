@@ -71,10 +71,10 @@ I build production-grade AWS infrastructure: VPCs that do not leak, IAM that doe
 
 <!-- BLOG-POST-LIST:START -->
 - Observability Architecture Series #7 — You cannot alarm on a SEARCH expression, and eight metric math functions carry a warning not to use them in alarms at all — Jan 2, 2027 <a href="https://jayanthkatta.com/blog/observability-architecture-cloudwatch-metric-math-search/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
+- GCP Weekly Intelligence #21 - 28 December 2026 to 1 January 2027 — Jan 2, 2027 <a href="https://jayanthkatta.com/blog/gcp-weekly-intelligence-28-december-2026-to-1-january-2027/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Weekly Intelligence #21 — 28 December 2026 - 1 January 2027 — Jan 2, 2027 <a href="https://jayanthkatta.com/blog/azure-weekly-intelligence-28-december-2026-1-january-2027/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - Azure Architecture Series #142 — Azure Automation and Runbooks — Jan 2, 2027 <a href="https://jayanthkatta.com/blog/azure-architecture-azure-automation-and-runbooks/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 - GCP Architecture Series #142 — IAP TCP Forwarding, and Life Without Public IPs — Jan 2, 2027 <a href="https://jayanthkatta.com/blog/gcp-architecture-iap-tcp-forwarding/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
-- Data Series #7 — Partitioning a table switches off row-level concurrency, and nothing tells you — Jan 2, 2027 <a href="https://jayanthkatta.com/blog/dataplatform-architecture-isolation-and-write-conflicts/"><img src="assets/link-read.svg" height="22" alt="Read post" /></a>
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://jayanthkatta.com/blog/"><img src="assets/link-writing.svg" height="34" alt="Read all writing" /></a>
